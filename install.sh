@@ -4,7 +4,7 @@
 #   curl -fsSL https://raw.githubusercontent.com/meta-engine/metaengine-protobuf-go-nethttp/main/install.sh | sh
 #
 # Environment overrides:
-#   VERSION   release to install (default: latest), e.g. VERSION=0.0.2
+#   VERSION   release to install (default: latest), e.g. VERSION=1.1.0
 #   BINDIR    install directory (default: $HOME/.local/bin)
 #   BASE_URL  override the release base URL (for mirrors / testing; supports file://)
 set -eu

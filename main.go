@@ -35,7 +35,7 @@ import (
 const (
 	repo           = "meta-engine/metaengine-protobuf-go-nethttp"
 	binaryBase     = "metaengine-protobuf-go-nethttp"
-	defaultVersion = "1.0.0"
+	defaultVersion = "1.1.0"
 	versionEnv     = "METAENGINE_PROTOBUF_GO_NETHTTP_VERSION"
 	baseURLEnv     = "METAENGINE_PROTOBUF_GO_NETHTTP_BASE_URL"
 )

@@ -19,6 +19,15 @@ Generate idiomatic Go `net/http` clients and models from Protocol Buffers defini
 
 Part of [MetaEngine](https://metaengine.eu).
 
+## Upgrading to v1.1.0
+
+Regenerate models, services and the internal codec together. The client encodes
+64-bit integers as decimal strings in JSON. For a scalar in a single-member
+`oneof`, pass a pointer to preserve an explicit zero and use nil for absence.
+
+Update streaming servers to send Connect JSON envelopes and a valid end-stream
+frame. A stream that closes without its terminal frame now returns an error.
+
 ## Install
 
 **go install**
